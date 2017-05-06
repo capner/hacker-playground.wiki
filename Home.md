@@ -1,3 +1,5 @@
+this maybe not updated, see the read me instead
+
 Welcome to the hacker-playground wiki!
 
 # About
